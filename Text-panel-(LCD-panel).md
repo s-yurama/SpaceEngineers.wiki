@@ -4,7 +4,7 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=360966557
 
 |Fields|Description|
 |:--|:--|
-|bool WritePublicText(String value, bool append = false)|writes value to the public text field.<br>If append is true then the value is appended to the end of the current text.|
+|bool WriteText(String value, bool append = false)|writes value to the public text field.<br>If append is true then the value is appended to the end of the current text.|
 |String GetPublicText()|returns the current content of the public text field.|
 |bool WritePublicTitle(String value, bool append = false)|sets the public title to value.<br>If append is true then the value is appended to the end of the current title.|
 |String GetPublicTitle()|returns the current public title.|
