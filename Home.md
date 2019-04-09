@@ -2,7 +2,7 @@
 
 [Official Guide(Outdated)](https://steamcommunity.com/sharedfiles/filedetails/?id=360966557)
 
-[[memo]]
+[[memo|99 99.memo]]
 
 ## Blocks
 
