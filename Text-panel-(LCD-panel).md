@@ -5,9 +5,9 @@ https://steamcommunity.com/sharedfiles/filedetails/?id=360966557
 |Fields|Description|
 |:--|:--|
 |bool WriteText(String value, bool append = false)|writes value to the public text field.<br>If append is true then the value is appended to the end of the current text.|
-|String GetPublicText()|returns the current content of the public text field.|
-|bool WritePublicTitle(String value, bool append = false)|sets the public title to value.<br>If append is true then the value is appended to the end of the current title.|
-|String GetPublicTitle()|returns the current public title.|
+|String GetText()|returns the current content of the public text field.|
+|bool WriteTitle(String value, bool append = false)|sets the public title to value.<br>If append is true then the value is appended to the end of the current title.|
+|String GetTitle()|returns the current public title.|
 |void AddImageToSelection(String id)|adds an image/texture to the end of the list of selected textures.<br>If no image/texture with the name id exists the texture ´Offline´ is added instead.|
 |void AddImagesToSelection(List<String> ids)|adds the images/textures to the end of the list of selected textures.<br>If no image/texture with the name id exists the texture ´Offline´ is added instead.|
 |void ShowPublicTextOnScreen()|enables the text to be shown.|
@@ -34,8 +34,8 @@ example:
 ```
     IMyTextPanel　panel = GridTerminalSystem.GetBlockWithName("Text Panel 1") as IMyTextPanel;
 
-    string text = panel.GetPublicText();
+    string text = panel.GetText();
 
-    panel.WritePublicText(text, false);
-    Panel.WritePublicText("hoge\n", true);
+    panel.WriteText(text, false);
+    Panel.WriteText("hoge\n", true);
 ```
