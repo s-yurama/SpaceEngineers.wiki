@@ -8,7 +8,5 @@ https://github.com/s-yurama/SpaceEngineers/tree/master/Sources/Sandbox.Common/Mo
 
 ## Blocks
 
-|Name|Interface name|
-|:--|:--|
-|Connector|[[IMyShipConnector|Connector]]|
-|Text panel (LCD panel)|[[IMyTextPanel|Text panel (LCD panel)]]|
++ [[IMyShipConnector|Connector]]
++ [[IMyTextPanel|Text panel (LCD panel)]]
